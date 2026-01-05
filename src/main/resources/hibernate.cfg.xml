@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- JDBC -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/warehouse?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC
+        </property>
+
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Revanth@123</property>
+
+        <!-- Hibernate -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQLDialect
+        </property>
+
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- ENTITY MAPPINGS -->
+        <mapping class="com.warehouse.entity.Warehouse"/>
+        <mapping class="com.warehouse.entity.Supplier"/>
+        <mapping class="com.warehouse.entity.Customer"/>
+        <mapping class="com.warehouse.entity.Product"/>
+        <mapping class="com.warehouse.entity.Bin"/>
+        <mapping class="com.warehouse.entity.PurchaseReceipt"/>
+        <mapping class="com.warehouse.entity.PurchaseItem"/>
+        <mapping class="com.warehouse.entity.SalesOrder"/>
+        <mapping class="com.warehouse.entity.OrderItem"/>
+        <mapping class="com.warehouse.entity.Dispatch"/>
+        <mapping class="com.warehouse.entity.ReturnLog"/>
+        <mapping class="com.warehouse.entity.StockLedger"/>
+
+    </session-factory>
+</hibernate-configuration>
